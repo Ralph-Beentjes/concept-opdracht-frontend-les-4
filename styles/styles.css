@@ -8,24 +8,489 @@
     4. Areas
         4.1 Header
         4.2 Introduction
-        etc.
-    5. Media Queries
-////////////////////////*/
+        4.3 Work
+        4.4 Services
+        4.5 Question Form
+        4.6 Footer
+ */
+    /*5. Media Queries*/
+ /*/
 
 /* ------------------------------- 1. Global Styles -------------------------------- */
+:root {
+    --purple-primary: #5722CD;
+    --blue: #4845E4;
+    --pink: #ED4385;
+    --standard-text: #0C0C0C;
+    --purple-secondary: #F2F0FF;
+    --grey-primary: #F3F6F9;
+    --grey-text: #7A7A7A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+    background: var(--pink);
+    border: var(--pink) 25px solid;
+    border-radius: 30px;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.15);
+}
+
+.article-background {
+    background: var(--grey-primary);
+}
+
+.question-form {
+    background: var(--purple-primary);
+}
 
 /* ------------------------------- 2. Typography ----------------------------------- */
+
+h1, h2, h3 {
+    font-family: "Merriweather", serif;
+    font-weight: 800;
+}
+
+p {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+}
+
+a {
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+}
+
+button {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: white;
+}
 
 /* ------------------------------- 3. Layout --------------------------------------- */
 
 /* --------------- 3.1 Reusables ----------------------- */
 
+.outer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.inner-container {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 1200px;
+    align-items: center;
+    margin: 0 20px;
+}
+
 /* --------------- 3.2 Other --------------------------- */
+
+.triangle-white {
+    width: 0;
+    height: 0;
+    border-left: 100vw solid white;
+    border-right: 5px solid transparent;
+    border-top: 50px solid transparent;
+}
+
+.triangle-grey {
+    width: 0;
+    height: 0;
+    border-left: 100vw solid var(--grey-primary);
+    border-right: 5px solid transparent;
+    border-top: 50px solid transparent;
+}
+
+.triangle-grey-reverse {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 100vw solid var(--grey-primary);
+    border-bottom: 50px solid transparent;
+}
+
+.triangle-purple {
+    width: 0;
+    height: 0;
+    border-left: 100vw solid var(--purple-primary);
+    border-right: 5px solid transparent;
+    border-top: 50px solid transparent;
+}
 
 /* ------------------------------- 4. Areas ---------------------------------------- */
 
 /* --------------- 4.1 Header ------------------------- */
 
+header {
+    background: var(--purple-primary)
+}
+
+.navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+ul a {
+    color: white;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    margin: 80px 0;
+    color: white;
+}
+
+h1 {
+    font-size: 60px;
+    text-align: center;
+}
+
+header button {
+    padding: 0 20px;
+}
+
+.squiggle-header {
+    flex-basis: 60px;
+    margin: -60px;
+}
+
 /* --------------- 4.2 Introduction ------------------- */
 
+.main-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    margin: 200px 0 150px 0;
+    width: 900px;
+    z-index: 1;
+}
+
+.main-intro h2 {
+    color: var(--purple-primary);
+    font-size: 28px;
+    text-align: center;
+}
+
+.main-intro p {
+    margin-top: 60px;
+}
+
+.main-intro::before {
+    content: "hello";
+    display: block;
+    position: absolute;
+    color: var(--purple-secondary);
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    font-size: 400px;
+    font-weight: 800;
+    margin-top: -150px;
+    z-index: -1;
+}
+
+p a {
+    color: var(--purple-primary);
+}
+
+/* --------------- 4.3 Work ------------------- */
+
+article {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 70px;
+    margin: 150px 20px;
+}
+
+.work-block {
+    z-index: 1;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.work-block::before {
+    content: "work";
+    display: block;
+    position: absolute;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    font-size: 400px;
+    font-weight: 800;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: -150px;
+    z-index: -1;
+}
+
+.article-reverse {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    align-items: center;
+    gap: 70px;
+}
+
+.article-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    height: 100%;
+}
+
+.squiggle-article {
+    margin-bottom: 40px;
+}
+
+.article-image {
+    display: flex;
+    flex-basis: 1300px;
+}
+
+.article-image img {
+    width: 100%;
+    height: auto;
+}
+
+.view-link {
+    color: var(--purple-primary);
+    font-weight: 800;
+    margin-top: 40px;
+}
+
+/*Het lukte hieronder niet om een lijn te maken, zodat ik die kon animeren naar een grotere lijn*/
+
+.view-link::after {
+    content: "--";
+    display: inline;
+    color: var(--purple-primary);
+    transition: transform .25s ease-in-out;
+}
+
+.view-link:hover::after {
+    content: "----";
+}
+
+/* --------------- 4.4 Services ------------------- */
+
+.services {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 70px 0;
+    margin: 200px 0 80px 0;
+    z-index: 1;
+}
+
+.services::before {
+    content: "services";
+    display: block;
+    position: absolute;
+    color: var(--purple-secondary);
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    font-size: 350px;
+    font-weight: 800;
+    margin-top: -300px;
+    z-index: -1;
+}
+
+.service-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-basis: 350px;
+    height: 350px;
+    padding: 30px;
+    gap: 15px 0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.16);
+    border: var(--purple-primary) 2px solid;
+    background: white;
+}
+
+.service-block p {
+    font-size: 16px;
+    color: var(--grey-text);
+}
+
+.service-block h3 {
+    color: var(--purple-primary);
+}
+
+.icons {
+    width: 70px;
+    height: 70px;
+}
+
+/* --------------- 4.5 Question Form ------------------- */
+
+
+
+.form-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin: 90px 0 30px 0;
+}
+
+.form-header h1 {
+    font-size: 45px;
+    font-weight: 600;
+    color: white;
+}
+
+.form-header p {
+    color: white;
+    font-weight: 300;
+}
+
+.input-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+
+form label {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: var(--grey-primary);
+}
+
+input {
+    width: 600px;
+    margin-bottom: 20px;
+    height: 30px;
+}
+
+input::placeholder {
+    font-family: "Roboto", sans-serif;
+}
+
+textarea {
+    width: 600px;
+    margin-bottom: 20px;
+}
+
+textarea::placeholder {
+    font-family: "Roboto", sans-serif;
+}
+
+.input-form button {
+    width: 200px;
+    margin-bottom: 100px;
+}
+
+
+/* --------------- 4.6 Footer ------------------- */
+
+.footer-background {
+    background: black;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 60px;
+}
+
+footer p {
+    color: var(--grey-primary);
+    font-size: 14px;
+}
+
 /* ------------------------------- 5. Media Queries -------------------------------- */
+
+@media screen and (max-width: 576px) {
+    h1 {
+        font-size: 50px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    article {
+        flex-direction: column-reverse;
+    }
+
+    .article-reverse {
+        flex-direction: column-reverse;
+    }
+
+    .article-image {
+        flex-basis: auto;
+    }
+
+    input {
+        width: 400px;
+    }
+
+    textarea {
+        width: 400px;
+    }
+
+    .main-intro {
+        width: 400px;
+    }
+
+    .main-intro::before {
+        font-size: 200px;
+    }
+
+    .work-block::before {
+        font-size: 200px;
+    }
+
+    .services::before {
+        font-size: 100px;
+        margin-top: -150px;
+    }
+
+    .services {
+        margin: 100px 0 0 0;
+    }
+
+
+}
